@@ -339,6 +339,7 @@
     },
     "70:QUESO AZUL EMPERADOR": {
         "sin_tacc": false,
+        "color": false,
         "img": false
     },
     "71:SARDO ALIGER": {
@@ -353,6 +354,7 @@
     },
     "73:ROMANITO ALIGER": {
         "sin_tacc": false,
+        "color": false,
         "img": false
     },
     "74:BARRA ALIGER": {
@@ -387,10 +389,12 @@
     },
     "80:BARRA CHEDDAR SPALEN": {
         "sin_tacc": false,
+        "color": false,
         "img": false
     },
     "81:FIAMBRIN SPALEN": {
         "sin_tacc": false,
+        "color": false,
         "img": false
     },
     "82:FRASCO X1.8KG 0": {
@@ -3354,6 +3358,16 @@
         "img": false
     },
     "139:LEBER CALCHAQUI": {
+        "sin_tacc": false,
+        "color": false,
+        "img": false
+    },
+    "44:PALETA PIARA AZUL": {
+        "sin_tacc": false,
+        "color": false,
+        "img": false
+    },
+    "117:GOUDA SABORIZADO QUESADA": {
         "sin_tacc": false,
         "color": false,
         "img": false
