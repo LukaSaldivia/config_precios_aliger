@@ -3371,5 +3371,15 @@
         "sin_tacc": false,
         "color": false,
         "img": false
+    },
+    "145:MUZZA BARRA PALADINI": {
+        "sin_tacc": false,
+        "color": false,
+        "img": false
+    },
+    "404:MILAN 1/2 MZ": {
+        "sin_tacc": false,
+        "color": false,
+        "img": false
     }
 }
